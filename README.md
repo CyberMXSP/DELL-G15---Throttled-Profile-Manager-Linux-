@@ -1,3 +1,8 @@
+![Linux](https://img.shields.io/badge/Linux-Compatible-green)
+![Intel](https://img.shields.io/badge/CPU-Intel-blue)
+![Status](https://img.shields.io/badge/status-active-success)
+
+# Throttled Profile Manager (Linux)
 # Throttled Profile Manager (Linux)
 
 Controle avançado de potência e temperatura da CPU em Linux utilizando `throttled`, com foco em notebooks como o Dell G15.
